@@ -15,9 +15,9 @@ A record of all my merged PRs and contributions to InsForge
 | [#51](https://github.com/InsForge/InsForge-sdk-js/pull/51) | HTTP retry with exponential backoff & jitter | insforge-sdk-js | 3pts |
 | [#945](https://github.com/InsForge/InsForge/pull/945) | Storage settings + configurable max upload size | InsForge | 3pts |
 | [#914](https://github.com/InsForge/InsForge/pull/914) | Custom domain for site deployment (full-stack) | InsForge | 2pts |
-| insforge-swift | AI chat completion streaming via SSE | insforge-swift | 3pts |
-| insforge-swift | Chunked multipart upload for large files | insforge-swift | 1pt |
-| insforge-swift | Swift lint fix | insforge-swift | 1pt |
+| [#18](https://github.com/InsForge/insforge-swift/pull/18) | AI chat completion streaming via SSE | insforge-swift | 3pts |
+| [#20](https://github.com/InsForge/insforge-swift/pull/20)| Chunked multipart upload for large files | insforge-swift | 1pt |
+| [#25](https://github.com/InsForge/insforge-swift/pull/25)| Swift lint fix | insforge-swift | 0pt |
 
 **Total: 13 points — 1st Place 🥇**
 
